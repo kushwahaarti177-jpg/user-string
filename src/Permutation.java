@@ -12,7 +12,7 @@ public static void main(String[] args) {
 			arr[1]=arr[arr.length-1];
 			arr[arr.length-1]= temp;
 		}
-		System.out.println("Adding log : "+Arrays.toString(arr));
+		System.out.println(Arrays.toString(arr));
 	}
 }
 }
