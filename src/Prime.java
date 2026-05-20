@@ -11,7 +11,7 @@ public class Prime {
 				break;}
 	}
 			 }
-	System.out.println(isPrime);
+	System.out.println("LOG:" + isPrime);
 		}
 	}
 
